@@ -507,70 +507,6 @@ function numero_escolhido(nr) {
   if (60 == nr) {
     document.frm.nr60.style.background = "#008000";
   }
-
-  if (61 == nr) {
-    document.frm.nr61.style.background = "#008000";
-  }
-  if (62 == nr) {
-    document.frm.nr62.style.background = "#008000";
-  }
-  if (63 == nr) {
-    document.frm.nr63.style.background = "#008000";
-  }
-  if (64 == nr) {
-    document.frm.nr64.style.background = "#008000";
-  }
-  if (65 == nr) {
-    document.frm.nr65.style.background = "#008000";
-  }
-
-  if (66 == nr) {
-    document.frm.nr66.style.background = "#008000";
-  }
-  if (67 == nr) {
-    document.frm.nr67.style.background = "#008000";
-  }
-  if (68 == nr) {
-    document.frm.nr68.style.background = "#008000";
-  }
-  if (69 == nr) {
-    document.frm.nr69.style.background = "#008000";
-  }
-  if (70 == nr) {
-    document.frm.nr70.style.background = "#008000";
-  }
-
-  if (71 == nr) {
-    document.frm.nr71.style.background = "#008000";
-  }
-  if (72 == nr) {
-    document.frm.nr72.style.background = "#008000";
-  }
-  if (73 == nr) {
-    document.frm.nr73.style.background = "#008000";
-  }
-  if (74 == nr) {
-    document.frm.nr74.style.background = "#008000";
-  }
-  if (75 == nr) {
-    document.frm.nr75.style.background = "#008000";
-  }
-
-  if (76 == nr) {
-    document.frm.nr76.style.background = "#008000";
-  }
-  if (77 == nr) {
-    document.frm.nr77.style.background = "#008000";
-  }
-  if (78 == nr) {
-    document.frm.nr78.style.background = "#008000";
-  }
-  if (79 == nr) {
-    document.frm.nr79.style.background = "#008000";
-  }
-  if (80 == nr) {
-    document.frm.nr80.style.background = "#008000";
-  }
 }
 
 // *********************************************************
@@ -615,6 +551,19 @@ function tamanhoTexto(textoNum, nomeComp) {
 // Ordena os numeros distribuidos nos jogos
 // *********************************************************
 function ordenarArray() {
+  var num_jogados = [
+    document.frm.NE01.value,
+    document.frm.NE02.value,
+    document.frm.NE03.value,
+    document.frm.NE04.value,
+    document.frm.NE05.value,
+    document.frm.NE06.value,
+    document.frm.NE07.value,
+    document.frm.NE08.value,
+    document.frm.NE09.value,
+    document.frm.NE10.value,
+  ];
+
   var jogosArray01 = [
     document.frm.JG0101.value,
     document.frm.JG0102.value,
@@ -745,7 +694,10 @@ function ordenarArray() {
   var soma14 = [document.frm.SOMA14.value];
 
   escreveJogos =
-    "JOGOS EM ORDEM CRESCENTE" +
+    "NÚMEROS JOGADOS" +
+    "\n " +
+    num_jogados +
+    "\n\n JOGOS EM ORDEM CRESCENTE" +
     "\n\n Jogo 01: " +
     jogosArray01.sort() +
     " = " +

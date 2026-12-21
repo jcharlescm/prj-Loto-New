@@ -580,6 +580,21 @@ function tamanhoTexto(textoNum, nomeComp) {
 // Ordena os numeros distribuidos nos jogos
 // *********************************************************
 function ordenarArray() {
+  var num_jogados = [
+    document.frm.NE01.value,
+    document.frm.NE02.value,
+    document.frm.NE03.value,
+    document.frm.NE04.value,
+    document.frm.NE05.value,
+    document.frm.NE06.value,
+    document.frm.NE07.value,
+    document.frm.NE08.value,
+    document.frm.NE09.value,
+    document.frm.NE10.value,
+    document.frm.NE11.value,
+    document.frm.NE12.value,
+  ];
+
   var jogosArray01 = [
     document.frm.JG0101.value,
     document.frm.JG0102.value,
@@ -710,7 +725,10 @@ function ordenarArray() {
   var soma14 = [document.frm.SOMA14.value];
 
   escreveJogos =
-    "JOGOS EM ORDEM CRESCENTE" +
+    "NÚMEROS JOGADOS" +
+    "\n " +
+    num_jogados +
+    "\n\n JOGOS EM ORDEM CRESCENTE" +
     "\n\n Jogo 01: " +
     jogosArray01.sort() +
     " = " +
